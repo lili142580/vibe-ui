@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.vite
+.output
+.cache
+.turbo
+pnpm-lock.yaml
+*.min.js
+*.min.css
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
