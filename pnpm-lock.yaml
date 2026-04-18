@@ -157,6 +157,10 @@ importers:
       '@vibe-ui/components':
         specifier: workspace:*
         version: link:../components
+    devDependencies:
+      rollup:
+        specifier: ^4.60.1
+        version: 4.60.1
 
   packages/docs:
     devDependencies:
